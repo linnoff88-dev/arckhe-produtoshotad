@@ -1,22 +1,11 @@
-ï»¿# produtoshotad
+[![arckhe-produtoshotad — ARCKHÉ AI](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-produtoshotad/)
 
-<div align="center">
-  <img src="capa/logo.svg" alt="ARCKHÉ AI" height="48" />
-  <p><strong>ARCKHÉ AI</strong></p>
-</div>
+# produtoshotad
 
+Pipeline de IA que transforma 1 foto de produto em 5 imagens de anúncio e 5 vídeos curtos (9:16), em 3 workers (Agnes/US$0, HyperFrames/sem IA de vídeo, ou o pipeline original Fal.ai/Seedance + ElevenLabs).
 
-Pipeline de IA que transforma 1 foto de produto em 5 imagens de anêÂºncio e 5 vêÂ­deos curtos (9:16), em 3 workers (Agnes/US$0, HyperFrames/sem IA de vêÂ­deo, ou o pipeline original Fal.ai/Seedance + ElevenLabs).
+## 📖 Guia de uso
 
-## ê°Å¸ââ Guia de uso
+Guia completo (landing + passo a passo): **https://linnoff88-dev.github.io/arckhe-produtoshotad/guia/**
 
-Guia completo (landing + passo a passo): **https://linnoff88-dev.github.io/arckhe-/guia/**
-
-Ver `doc/CLAUDE.md` e `doc/PLANO-WORKFLOWS.md` para a documentaêÂ§êÂ£o têÂ©cnica completa dos 3 workers.
-
----
-
-<div align="center">
-  <img src="capa/logo.svg" alt="ARCKHÉ AI" height="32" />
-  <p><strong>ARCKHÉ AI</strong></p>
-</div>
+Ver `doc/CLAUDE.md` e `doc/PLANO-WORKFLOWS.md` para a documentação técnica completa dos 3 workers.
